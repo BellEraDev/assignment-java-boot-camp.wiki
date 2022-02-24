@@ -44,6 +44,11 @@
 |--------|---------------------------------|:------------------:|---------------------------|----------------------------|
 | Get    | /api/v1/product/{keyword}       | ค้นหา product by keyword |  {}                      |    {}                     |
 
+***
+
+<img width="1198" alt="image" src="https://user-images.githubusercontent.com/67476386/155442494-9636fc0c-d8a6-49e9-b175-f8bc59ecfc00.png">
+
+
 
 
 
