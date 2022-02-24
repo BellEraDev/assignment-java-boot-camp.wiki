@@ -30,6 +30,23 @@
 10. Summary
 > ระบบจะ redirect ไปยังหน้า summary เพื่อแสดงใบแจ้งการชำระเงิน
 
+***
+
+## RESTful API
+* API Search product by keyword
+* API Product detail
+* API Add to cart
+* API Shopping detail
+* API Add address for shipping
+* API Payment
+
+| Method | Url                             |     Description    | Sample Valid Request Body | Sample Valid Response Body |
+|--------|---------------------------------|:------------------:|---------------------------|----------------------------|
+| Get    | /api/v1/product/{keyword}       | ค้นหา product by keyword |  {}                      |    {}                     |
+
+
+
+
 
 
 
