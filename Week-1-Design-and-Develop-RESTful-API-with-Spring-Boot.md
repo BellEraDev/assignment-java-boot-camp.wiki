@@ -8,6 +8,7 @@
 ## E-commerce Flow
 ### Search by keyword "Adidas NMD"
 ![image](https://user-images.githubusercontent.com/67476386/155438633-3b166cb0-003f-4176-ad59-b2fa8b18efe9.png)
+*** ลูกค้าสมัครสมาชิกและได้ login ระบบแล้ว
 1. Search product by keyword
 > ใส่ keyword ที่จะค้นหาสินค้า จากนั้นคลิกไอคอนสีส้มเพื่อทำการค้นหา
 2. Choose a product
