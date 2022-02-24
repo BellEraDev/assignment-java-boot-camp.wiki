@@ -28,7 +28,8 @@
 10. Summary
 > ระบบจะ redirect ไปยังหน้า summary เพื่อแสดงใบแจ้งการชำระเงิน
 
-![image](https://user-images.githubusercontent.com/67476386/155438032-8343c982-08c6-4467-a5de-468910789fe8.png)
+![image](https://user-images.githubusercontent.com/67476386/155438264-d3bf505e-14ae-4c57-95a7-ddf85b7efe97.png)
+
 
 
 
