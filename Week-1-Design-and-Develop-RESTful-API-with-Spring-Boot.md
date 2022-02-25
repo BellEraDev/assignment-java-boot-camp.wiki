@@ -42,7 +42,8 @@
 
 | Method | Url                             |     Description    | Sample Valid Request Body | Sample Valid Response Body |
 |--------|---------------------------------|:------------------:|---------------------------|----------------------------|
-| Get    | /api/v1/product/{keyword}       | ค้นหา product by keyword |  {}                      |    {}                     |
+| Get    | /api/v1/products/keyword/{keyword}       | ค้นหา product by keyword |                      |  [{ "_id": 01, "name": "POCA SHOE NMD Sneakers Fashion รองเท้า ลำลอง ผ้าใบ", "price": "1900", "salesPrice": "399", satisfiedScore: "3.5", "quantity": "70", "originalAddress": { "label": "30/167", "postalCode": "12110", "provinceCode": "01", "districtCode": "0116", "subDistrictCode": "011601" } , "description": "สวมใส่สบาย", "size": "30", "sizeUnit": "cm"}]  |
+| Get    | /api/v1/products/{productID}    |  เรียก product detail by productID    |                  | { "_id": 01, "name": "POCA SHOE NMD Sneakers Fashion รองเท้า ลำลอง ผ้าใบ", "price": "1900", "salesPrice": "399", satisfiedScore: "3.5", "quantity": "70", "originalAddress": { "label": "30/167", "postalCode": "12110", "provinceCode": "01", "districtCode": "0116", "subDistrictCode": "011601" }, "description": "สวมใส่สบาย", "size": "30", "sizeUnit": "cm"} |
 
 ***
 
